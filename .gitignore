@@ -1,0 +1,12 @@
+# Neovim generated files
+*.log
+
+# Treesitter parsers (compiled, platform-specific)
+parser/
+
+# Lazy.nvim plugin store (each user installs their own)
+# Keep lazy-lock.json for reproducible installs
+
+# OS
+.DS_Store
+Thumbs.db
