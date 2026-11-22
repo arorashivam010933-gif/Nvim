@@ -67,7 +67,7 @@ sudo pacman -S neovim lazygit ripgrep fd nodejs ttf-jetbrains-mono-nerd
 ### Install
 ```bash
 # Clone directly into Neovim config location
-git clone https://github.com/YOUR_USERNAME/nvimConfig ~/.config/nvim
+git clone https://github.com/arorashivam010933-gif/Nvim.git ~/.config/nvim
 
 # Open Neovim — plugins auto-install on first launch
 nvim
